@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spielesammlung</title>
+  <meta name="description" content="Alle Spiele und Apps an einem Ort: Papierfresser, Hexwelt, Live-Abstimmungen, Länder-Kilometer und bald Schafe.">
+  <meta name="theme-color" content="#120f2e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Spiele">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Gemeinsame Symbole (24er-Raster, 2px Strich, currentColor) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.6v14.8a1 1 0 0 0 1.5.9l12.2-7.4a1 1 0 0 0 0-1.8L8.5 3.7A1 1 0 0 0 7 4.6Z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.4L2 14.6A3 3 0 0 0 7.2 17L9 15h6l1.8 2a3 3 0 0 0 5.2-2.4l-.7-6.2A4 4 0 0 0 17.3 5Z"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.6 2.6l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.4-.4-2.4Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2.8 8 4.6v9.2l-8 4.6-8-4.6V7.4Z"/><path d="m4 7.4 8 4.6 8-4.6M12 12v9.2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18Z"/><path d="m9.5 13 2 2 3.5-3.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3.5c3 0 4.5 10 8 10H21M3 17h3.5c1.4 0 2.4-2.1 3.3-4.4M14.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
+
+  <div class="sky" aria-hidden="true">
+    <i class="aurora a1"></i><i class="aurora a2"></i><i class="aurora a3"></i>
+    <canvas id="stars"></canvas>
+  </div>
+
+  <a class="skip" href="#games">Zu den Spielen springen</a>
+
+  <header class="hero">
+    <div class="hero-mark" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="hm-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+          <linearGradient id="hm-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ee8fa"/><stop offset="1" stop-color="#5b6cff"/></linearGradient>
+          <linearGradient id="hm-c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ad5"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+          <linearGradient id="hm-d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8af5b4"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+        </defs>
+        <g class="tile t1"><rect x="10" y="10" width="46" height="46" rx="14" fill="url(#hm-a)"/><rect x="10" y="10" width="46" height="23" rx="14" fill="#fff" opacity=".22"/><path d="M27 24v18l14-9Z" fill="#fff"/></g>
+        <g class="tile t2"><rect x="64" y="10" width="46" height="46" rx="14" fill="url(#hm-b)"/><rect x="64" y="10" width="46" height="23" rx="14" fill="#fff" opacity=".22"/><path d="m87 21 10 5.8v11.4L87 44l-10-5.8V26.8Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g>
+        <g class="tile t3"><rect x="10" y="64" width="46" height="46" rx="14" fill="url(#hm-c)"/><rect x="10" y="64" width="46" height="23" rx="14" fill="#fff" opacity=".22"/><circle cx="33" cy="87" r="10" fill="none" stroke="#fff" stroke-width="4"/><circle cx="33" cy="87" r="3" fill="#fff"/></g>
+        <g class="tile t4"><rect x="64" y="64" width="46" height="46" rx="14" fill="url(#hm-d)"/><rect x="64" y="64" width="46" height="23" rx="14" fill="#fff" opacity=".22"/><path d="M76 98V84M87 98V76M98 98V88" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+      </svg>
+    </div>
+    <h1 class="title">Spiele<span>sammlung</span></h1>
+    <p class="lead">Alle Spiele und Apps an einem Ort. Direkt im Browser, ohne Installation, auf Handy, Tablet und Computer.</p>
+    <div class="hero-actions">
+      <a id="continueBtn" class="btn primary" href="#games">
+        <svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span id="continueLabel">Spiel aussuchen</span>
+      </a>
+      <button id="randomBtn" class="btn ghost" type="button">
+        <svg class="i" aria-hidden="true"><use href="#i-shuffle"/></svg><span>Zufallsspiel</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="games" tabindex="-1">
+    <div class="toolbar">
+      <div class="filters" role="radiogroup" aria-label="Kategorie">
+        <button class="chip" type="button" role="radio" aria-checked="true" data-filter="all"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg>Alle <b class="count" data-count="all"></b></button>
+        <button class="chip" type="button" role="radio" aria-checked="false" data-filter="game"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg>Spiele <b class="count" data-count="game"></b></button>
+        <button class="chip" type="button" role="radio" aria-checked="false" data-filter="app"><svg class="i" aria-hidden="true"><use href="#i-tool"/></svg>Apps <b class="count" data-count="app"></b></button>
+      </div>
+      <label class="search">
+        <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+        <span class="sr">Suchen</span>
+        <input id="search" type="search" placeholder="Suchen …" autocomplete="off" enterkeyhint="search">
+      </label>
+    </div>
+
+    <p id="resultInfo" class="sr" aria-live="polite"></p>
+
+    <ul class="grid" id="grid">
+      <!-- Papierfresser -->
+      <li class="card" data-id="papierfresser" data-kind="game" style="--c1:#ff8a00;--c2:#ec4899;--glow:236 72 153" data-search="papierfresser gebiet erobern bots mehrspieler online raum io">
+        <a class="art" href="https://bzjrdt2rzb-maker.github.io/Nr2/" tabindex="-1" aria-hidden="true">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7e8"/><stop offset="1" stop-color="#ffe4f0"/></linearGradient>
+              <linearGradient id="pf-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+              <linearGradient id="pf-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+              <linearGradient id="pf-c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6ee7b7"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+              <pattern id="pf-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#7c3aed" stroke-opacity=".08"/></pattern>
+            </defs>
+            <rect width="320" height="180" fill="url(#pf-bg)"/>
+            <rect width="320" height="180" fill="url(#pf-grid)"/>
+            <path d="M20 30h88v32h24v52H52V90H20Z" fill="url(#pf-a)" stroke="#5b21b6" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M20 30h88v10H20Z" fill="#fff" opacity=".25"/>
+            <path d="M204 104h80v56h-112v-28h32Z" fill="url(#pf-b)" stroke="#c2410c" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M226 18h70v50h-44V46h-26Z" fill="url(#pf-c)" stroke="#047857" stroke-width="3" stroke-linejoin="round"/>
+            <path class="trail" d="M132 92h44v-34h44v40" fill="none" stroke="#a78bfa" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 12"/>
+            <g class="bob">
+              <ellipse cx="220" cy="118" rx="14" ry="4" fill="#2b1d4e" opacity=".18"/>
+              <circle cx="220" cy="100" r="15" fill="url(#pf-a)" stroke="#5b21b6" stroke-width="3"/>
+              <circle cx="214" cy="97" r="4.2" fill="#fff"/><circle cx="226" cy="97" r="4.2" fill="#fff"/>
+              <circle cx="215" cy="98" r="2" fill="#2b1d4e"/><circle cx="227" cy="98" r="2" fill="#2b1d4e"/>
+              <path d="M214 92a7 7 0 0 1 4-4" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+            </g>
+            <g>
+              <circle cx="72" cy="140" r="11" fill="url(#pf-b)" stroke="#c2410c" stroke-width="2.5"/>
+              <circle cx="68" cy="138" r="2.6" fill="#fff"/><circle cx="76" cy="138" r="2.6" fill="#fff"/>
+            </g>
+          </svg>
+          <span class="badge-img"><img src="https://bzjrdt2rzb-maker.github.io/Nr2/icon.png" alt="" loading="lazy" width="44" height="44"></span>
+        </a>
+        <div class="body">
+          <div class="kind"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg>Spiel</div>
+          <h2><a class="play-link" href="https://bzjrdt2rzb-maker.github.io/Nr2/">Papierfresser</a></h2>
+          <p>Erobere Gebiet, schneide Gegner ab und pass auf deine eigene Spur auf. Allein gegen Bots oder online mit Freunden.</p>
+          <ul class="tags">
+            <li><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Allein</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Mehrspieler</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Handy</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary small" href="https://bzjrdt2rzb-maker.github.io/Nr2/" data-play><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span>Spielen</span></a>
+            <a class="btn ghost small icon-only" href="https://github.com/bzjrdt2rzb-maker/Nr2" aria-label="Quellcode von Papierfresser auf GitHub" title="Quellcode auf GitHub"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></a>
+          </div>
+        </div>
+      </li>
+
+      <!-- Hexwelt -->
+      <li class="card" data-id="hexwelt" data-kind="game" style="--c1:#818cf8;--c2:#4f46e5;--glow:99 102 241" data-search="hexwelt hex tiles land bauen aufbau 3d skandinavien mittelmeer puzzle">
+        <a class="art" href="https://bzjrdt2rzb-maker.github.io/Nr4-tiles/" tabindex="-1" aria-hidden="true">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="hx-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2a83"/><stop offset=".6" stop-color="#4c3fb5"/><stop offset="1" stop-color="#f59e8b"/></linearGradient>
+              <linearGradient id="hx-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+              <linearGradient id="hx-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+              <linearGradient id="hx-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+              <linearGradient id="hx-m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#94a3b8"/><stop offset=".5" stop-color="#cbd5e1"/><stop offset=".5" stop-color="#64748b"/><stop offset="1" stop-color="#475569"/></linearGradient>
+              <g id="hx-tile"><path d="M0-22 38-11v22L0 22-38 11v-22Z"/></g>
+            </defs>
+            <rect width="320" height="180" fill="url(#hx-bg)"/>
+            <circle cx="262" cy="40" r="18" fill="#fff7d6" opacity=".9"/><circle cx="262" cy="40" r="32" fill="#fff7d6" opacity=".15"/>
+            <g transform="translate(160 118) scale(1 .62)">
+              <g stroke="#14532d" stroke-width="2.4" stroke-linejoin="round">
+                <use href="#hx-tile" fill="url(#hx-w)" stroke="#075985" transform="translate(-76 -44)"/>
+                <use href="#hx-tile" fill="url(#hx-g)" transform="translate(0 -44)"/>
+                <use href="#hx-tile" fill="url(#hx-g)" transform="translate(76 -44)"/>
+                <use href="#hx-tile" fill="url(#hx-g)" transform="translate(-38 0)"/>
+                <use href="#hx-tile" fill="url(#hx-s)" stroke="#92400e" transform="translate(38 0)"/>
+                <use href="#hx-tile" fill="url(#hx-w)" stroke="#075985" transform="translate(-114 0)"/>
+                <use href="#hx-tile" fill="url(#hx-g)" transform="translate(114 0)"/>
+                <use href="#hx-tile" fill="url(#hx-g)" transform="translate(-76 44)"/>
+                <use href="#hx-tile" fill="url(#hx-w)" stroke="#075985" transform="translate(0 44)"/>
+                <use href="#hx-tile" fill="url(#hx-g)" transform="translate(76 44)"/>
+              </g>
+            </g>
+            <g class="bob slow">
+              <path d="M140 92 160 54l20 38Z" fill="url(#hx-m)" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+              <path d="m153 67 7-13 7 13-4 3-3-3-3 3Z" fill="#fff"/>
+            </g>
+            <g>
+              <path d="M212 72h8v12h-8Z" fill="#7c2d12"/><path d="M216 44 230 74h-28Z" fill="#15803d" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/><path d="M216 44 223 59h-14Z" fill="#4ade80"/>
+              <path d="M98 72h6v10h-6Z" fill="#7c2d12"/><path d="M101 52 112 74H90Z" fill="#16a34a" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>
+            </g>
+            <g>
+              <path d="M188 92h18v12h-18Z" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><path d="m185 93 12-10 12 10Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2" stroke-linejoin="round"/><path d="M195 97h4v7h-4Z" fill="#fbbf24"/>
+            </g>
+            <path class="shine" d="M70 150c20-6 40-6 60 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+          </svg>
+          <span class="badge-img"><img src="https://bzjrdt2rzb-maker.github.io/Nr4-tiles/icons/icon.svg" alt="" loading="lazy" width="44" height="44"></span>
+        </a>
+        <div class="body">
+          <div class="kind"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg>Spiel</div>
+          <h2><a class="play-link" href="https://bzjrdt2rzb-maker.github.io/Nr4-tiles/">Hexwelt</a></h2>
+          <p>Endlos Land bauen, Feld für Feld. Passende Kanten geben Punkte, aus Bauplänen wachsen Speziallandschaften in 3D.</p>
+          <ul class="tags">
+            <li><svg class="i" aria-hidden="true"><use href="#i-cube"/></svg>3D</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg>Gamepad</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-offline"/></svg>Offline</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary small" href="https://bzjrdt2rzb-maker.github.io/Nr4-tiles/" data-play><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span>Spielen</span></a>
+            <a class="btn ghost small icon-only" href="https://github.com/bzjrdt2rzb-maker/Nr4-tiles" aria-label="Quellcode von Hexwelt auf GitHub" title="Quellcode auf GitHub"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></a>
+          </div>
+        </div>
+      </li>
+
+      <!-- Schafe (in Arbeit) -->
+      <li class="card soon" data-id="schafe" data-kind="game" style="--c1:#a3e635;--c2:#16a34a;--glow:132 204 22" data-search="schafe sheep herde bald neu">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="sf-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bae6fd"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+              <linearGradient id="sf-h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+              <linearGradient id="sf-h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+              <radialGradient id="sf-w" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/></radialGradient>
+              <g id="sf-sheep">
+                <ellipse cx="0" cy="22" rx="20" ry="4" fill="#14532d" opacity=".25"/>
+                <path d="M-11 12v10M-4 13v10M5 13v10M12 12v10" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+                <g fill="url(#sf-w)" stroke="#94a3b8" stroke-width="1.6">
+                  <circle cx="-12" cy="2" r="9"/><circle cx="-3" cy="-4" r="10"/><circle cx="8" cy="-3" r="9.5"/><circle cx="14" cy="5" r="8"/><circle cx="2" cy="7" r="10"/><circle cx="-10" cy="9" r="7.5"/>
+                </g>
+                <ellipse cx="22" cy="2" rx="7.5" ry="9" fill="#334155"/>
+                <ellipse cx="18" cy="-5" rx="5" ry="2.6" fill="#475569" transform="rotate(-25 18 -5)"/>
+                <circle cx="24.5" cy="0" r="1.8" fill="#fff"/><circle cx="25" cy="0.3" r=".9" fill="#0f172a"/>
+                <path d="M-6 -10a8 8 0 0 1 8-3" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </defs>
+            <rect width="320" height="180" fill="url(#sf-bg)"/>
+            <g fill="#fff" opacity=".9"><ellipse cx="62" cy="34" rx="26" ry="9"/><ellipse cx="80" cy="28" rx="16" ry="10"/><ellipse cx="236" cy="26" rx="22" ry="8"/></g>
+            <path d="M0 104c60-34 120-34 180-8s110 16 140-6v90H0Z" fill="url(#sf-h1)"/>
+            <path d="M0 136c70-22 150-22 210 0s90 10 110 0v44H0Z" fill="url(#sf-h2)"/>
+            <g stroke="#92400e" stroke-width="4" stroke-linecap="round"><path d="M222 112v34M252 108v34M282 104v34M216 120l72-10M216 132l72-10"/></g>
+            <g transform="translate(92 118)"><use href="#sf-sheep" class="bob"/></g>
+            <use href="#sf-sheep" transform="translate(168 140) scale(.8)"/>
+            <g transform="translate(40 150) scale(-.7 .7)"><use href="#sf-sheep" class="bob slow"/></g>
+          </svg>
+          <span class="ribbon"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Bald</span>
+        </div>
+        <div class="body">
+          <div class="kind"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg>Spiel</div>
+          <h2>Schafe</h2>
+          <p>Ein neues Spiel rund um eine wollige Herde. Es ist noch in Arbeit und erscheint hier, sobald es spielbar ist.</p>
+          <ul class="tags"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>In Arbeit</li></ul>
+          <div class="actions">
+            <button class="btn primary small" type="button" disabled><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span>Bald spielbar</span></button>
+            <a class="btn ghost small icon-only" href="https://github.com/bzjrdt2rzb-maker/Nr6-Schafe" aria-label="Quellcode von Schafe auf GitHub" title="Quellcode auf GitHub"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></a>
+          </div>
+        </div>
+      </li>
+
+      <!-- Nr3 for PowerPoint -->
+      <li class="card" data-id="nr3" data-kind="app" style="--c1:#5c7cfa;--c2:#3b5bdb;--glow:76 110 245" data-search="nr3 powerpoint präsentation abstimmung umfrage live quiz mentimeter qr">
+        <a class="art" href="https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/studio.html" tabindex="-1" aria-hidden="true">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="n3-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e2a78"/><stop offset="1" stop-color="#3b5bdb"/></linearGradient>
+              <linearGradient id="n3-b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5b4fc"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+              <linearGradient id="n3-b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#fab005"/></linearGradient>
+            </defs>
+            <rect width="320" height="180" fill="url(#n3-bg)"/>
+            <g opacity=".14" fill="#fff"><circle cx="40" cy="30" r="40"/><circle cx="300" cy="170" r="60"/></g>
+            <rect x="34" y="26" width="178" height="112" rx="10" fill="#f8fafc" stroke="#0f172a" stroke-opacity=".3" stroke-width="2"/>
+            <rect x="34" y="26" width="178" height="18" rx="10" fill="#e2e8f0"/>
+            <rect x="48" y="52" width="70" height="7" rx="3.5" fill="#334155"/>
+            <g class="bars">
+              <rect class="bar b1" x="56" y="78" width="26" height="48" rx="4" fill="url(#n3-b1)"/>
+              <rect class="bar b2" x="94" y="94" width="26" height="32" rx="4" fill="url(#n3-b1)"/>
+              <rect class="bar b3" x="132" y="66" width="26" height="60" rx="4" fill="url(#n3-b2)"/>
+              <rect class="bar b4" x="170" y="102" width="26" height="24" rx="4" fill="url(#n3-b1)"/>
+            </g>
+            <path d="M118 138h10l-2 16h-6Z" fill="#cbd5e1"/><rect x="100" y="152" width="46" height="6" rx="3" fill="#cbd5e1"/>
+            <g class="bob">
+              <rect x="226" y="52" width="62" height="108" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+              <rect x="232" y="62" width="50" height="88" rx="6" fill="#f8fafc"/>
+              <g fill="#0f172a">
+                <rect x="240" y="72" width="14" height="14" rx="2"/><rect x="260" y="72" width="14" height="14" rx="2"/><rect x="240" y="92" width="14" height="14" rx="2"/>
+                <rect x="260" y="92" width="5" height="5"/><rect x="269" y="92" width="5" height="5"/><rect x="264" y="101" width="5" height="5"/>
+              </g>
+              <g fill="#f8fafc"><rect x="244" y="76" width="6" height="6"/><rect x="264" y="76" width="6" height="6"/><rect x="244" y="96" width="6" height="6"/></g>
+              <rect x="240" y="114" width="34" height="9" rx="4.5" fill="#3b5bdb"/>
+              <rect x="240" y="128" width="34" height="9" rx="4.5" fill="#e2e8f0"/>
+            </g>
+          </svg>
+          <span class="badge-img"><img src="https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/assets/favicon.svg" alt="" loading="lazy" width="44" height="44"></span>
+        </a>
+        <div class="body">
+          <div class="kind"><svg class="i" aria-hidden="true"><use href="#i-tool"/></svg>App</div>
+          <h2><a class="play-link" href="https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/studio.html">Nr3 for PowerPoint</a></h2>
+          <p>Präsentationen mit Live-Abstimmungen. PowerPoint öffnen, Fragen einbauen, das Publikum stimmt per QR-Code ab.</p>
+          <ul class="tags">
+            <li><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg>Live-Umfragen</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Publikum</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary small" href="https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/studio.html" data-play><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span>Öffnen</span></a>
+            <a class="btn ghost small" href="https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/" data-play title="Als Publikum mitmachen"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>Mitmachen</span></a>
+            <a class="btn ghost small icon-only" href="https://github.com/bzjrdt2rzb-maker/Nr3-for-PowerPoint" aria-label="Quellcode von Nr3 for PowerPoint auf GitHub" title="Quellcode auf GitHub"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></a>
+          </div>
+        </div>
+      </li>
+
+      <!-- Länder-Kilometer -->
+      <li class="card" data-id="laender-km" data-kind="app" style="--c1:#3fd0c9;--c2:#0e7490;--glow:63 208 201" data-search="länder kilometer laender entfernung globus globle karte distanz">
+        <a class="art" href="https://bzjrdt2rzb-maker.github.io/RepoNR1/" tabindex="-1" aria-hidden="true">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <radialGradient id="lk-bg" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#12305e"/><stop offset="1" stop-color="#050b18"/></radialGradient>
+              <radialGradient id="lk-o" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#1d4f8f"/><stop offset="1" stop-color="#0b1f40"/></radialGradient>
+              <clipPath id="lk-clip"><circle cx="160" cy="98" r="64"/></clipPath>
+            </defs>
+            <rect width="320" height="180" fill="url(#lk-bg)"/>
+            <g fill="#fff" opacity=".6"><circle cx="30" cy="30" r="1.2"/><circle cx="70" cy="150" r="1"/><circle cx="280" cy="40" r="1.4"/><circle cx="250" cy="140" r="1"/><circle cx="300" cy="96" r="1"/><circle cx="18" cy="100" r="1.4"/></g>
+            <circle cx="160" cy="98" r="76" fill="#3fd0c9" opacity=".08"/>
+            <circle cx="160" cy="98" r="64" fill="url(#lk-o)"/>
+            <g clip-path="url(#lk-clip)">
+              <g class="spin-land" fill="#2fa58f" stroke="#5eead4" stroke-opacity=".5" stroke-width="1.2">
+                <path d="M110 60c14-8 30-6 40 4s4 22-8 26-16 16-26 12-16-14-14-24 2-14 8-18Z"/>
+                <path d="M168 50c16-4 30 4 34 16s-6 18-2 28 10 18 2 26-22 4-26-8-12-14-14-26 0-30 6-36Z"/>
+                <path d="M196 128c10-2 20 4 18 12s-14 10-20 6-6-16 2-18Z"/>
+                <path d="M270 60c14-8 30-6 40 4s4 22-8 26-16 16-26 12-16-14-14-24 2-14 8-18Z"/>
+              </g>
+              <g fill="none" stroke="#fff" stroke-opacity=".12"><ellipse cx="160" cy="98" rx="64" ry="22"/><ellipse cx="160" cy="98" rx="26" ry="64"/></g>
+            </g>
+            <circle cx="160" cy="98" r="64" fill="none" stroke="#5eead4" stroke-opacity=".4" stroke-width="1.5"/>
+            <path d="M122 76c-2-28 50-46 78-22" fill="none" stroke="#f5b84b" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8" class="trail"/>
+            <g><circle cx="122" cy="78" r="5" fill="#f5b84b" stroke="#fff" stroke-width="2"/></g>
+            <g class="bob"><path d="M200 38c-8 0-13 6-13 13 0 9 13 21 13 21s13-12 13-21c0-7-5-13-13-13Z" fill="#f5b84b" stroke="#7c4a03" stroke-width="2"/><circle cx="200" cy="51" r="4.5" fill="#fff"/></g>
+            <rect x="222" y="18" width="78" height="28" rx="14" fill="#0b1730" stroke="#3fd0c9" stroke-opacity=".6"/>
+            <text x="261" y="37" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="900" font-size="14" fill="#e8f1fb">8 215 km</text>
+          </svg>
+          <span class="badge-img"><img src="https://bzjrdt2rzb-maker.github.io/RepoNR1/icon-192.png" alt="" loading="lazy" width="44" height="44"></span>
+        </a>
+        <div class="body">
+          <div class="kind"><svg class="i" aria-hidden="true"><use href="#i-tool"/></svg>App</div>
+          <h2><a class="play-link" href="https://bzjrdt2rzb-maker.github.io/RepoNR1/">Länder-Kilometer</a></h2>
+          <p>Entfernungen zwischen 197 Ländern speichern und nachschlagen, mit drehendem Globus. Praktisch als Helfer für Länder-Ratespiele.</p>
+          <ul class="tags">
+            <li><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>197 Länder</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-offline"/></svg>Offline</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary small" href="https://bzjrdt2rzb-maker.github.io/RepoNR1/" data-play><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span>Öffnen</span></a>
+            <a class="btn ghost small icon-only" href="https://github.com/bzjrdt2rzb-maker/RepoNR1" aria-label="Quellcode von Länder-Kilometer auf GitHub" title="Quellcode auf GitHub"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></a>
+          </div>
+        </div>
+      </li>
+    </ul>
+
+    <div id="empty" class="empty" hidden>
+      <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+      <p>Nichts gefunden für „<b id="emptyTerm"></b>“.</p>
+      <button id="clearSearch" class="btn ghost small" type="button"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg><span>Suche löschen</span></button>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p>Spielesammlung · <a href="https://github.com/bzjrdt2rzb-maker/Nr5-spielesammlung">Quellcode auf GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

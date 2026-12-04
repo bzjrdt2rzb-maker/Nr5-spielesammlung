@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2170"/><stop offset="1" stop-color="#0b0a22"/></linearGradient>
+    <radialGradient id="gl" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ee8fa"/><stop offset="1" stop-color="#5b6cff"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ad5"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8af5b4"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#gl)"/>
+  <g transform="translate(76 76)">
+    <rect width="168" height="168" rx="48" fill="url(#a)"/><rect width="168" height="84" rx="48" fill="#fff" opacity=".2"/><path d="M62 50v68l54-34Z" fill="#fff"/>
+    <rect x="192" width="168" height="168" rx="48" fill="url(#b)"/><rect x="192" width="168" height="84" rx="48" fill="#fff" opacity=".2"/><path d="m276 40 38 22v44l-38 22-38-22V62Z" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+    <rect y="192" width="168" height="168" rx="48" fill="url(#c)"/><rect y="192" width="168" height="84" rx="48" fill="#fff" opacity=".2"/><circle cx="84" cy="276" r="36" fill="none" stroke="#fff" stroke-width="14"/><circle cx="84" cy="276" r="11" fill="#fff"/>
+    <rect x="192" y="192" width="168" height="168" rx="48" fill="url(#d)"/><rect x="192" y="192" width="168" height="84" rx="48" fill="#fff" opacity=".2"/><path d="M236 316v-46M276 316v-76M316 316v-30" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  </g>
+</svg>
