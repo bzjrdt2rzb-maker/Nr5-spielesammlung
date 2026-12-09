@@ -10,6 +10,7 @@ Startseite mit Links zu allen Spielen und Apps:
 | Salon Mähgnifique | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr6-Schafe/> | [Nr6-Schafe](https://github.com/bzjrdt2rzb-maker/Nr6-Schafe) |
 | Dino-Grabung | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr7-dino/> | [Nr7-dino](https://github.com/bzjrdt2rzb-maker/Nr7-dino) |
 | Escape Room | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr8-Spiel/> | [Nr8-Spiel](https://github.com/bzjrdt2rzb-maker/Nr8-Spiel) |
+| Rätsel-Rallye | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr9-Puzzle/> | [Nr9-Puzzle](https://github.com/bzjrdt2rzb-maker/Nr9-Puzzle) |
 | Nr3 for PowerPoint | App | <https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/studio.html> | [Nr3-for-PowerPoint](https://github.com/bzjrdt2rzb-maker/Nr3-for-PowerPoint) |
 | Länder-Kilometer | App | <https://bzjrdt2rzb-maker.github.io/RepoNR1/> | [RepoNR1](https://github.com/bzjrdt2rzb-maker/RepoNR1) |
 
