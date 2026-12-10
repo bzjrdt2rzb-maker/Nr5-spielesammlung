@@ -11,6 +11,7 @@ Startseite mit Links zu allen Spielen und Apps:
 | Dino-Grabung | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr7-dino/> | [Nr7-dino](https://github.com/bzjrdt2rzb-maker/Nr7-dino) |
 | Escape Room | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr8-Spiel/> | [Nr8-Spiel](https://github.com/bzjrdt2rzb-maker/Nr8-Spiel) |
 | Rätsel-Rallye | Spiel | <https://bzjrdt2rzb-maker.github.io/Nr9-Puzzle/> | [Nr9-Puzzle](https://github.com/bzjrdt2rzb-maker/Nr9-Puzzle) |
+| Mathe-Arena | Lernspiel | <https://bzjrdt2rzb-maker.github.io/Nr10-Mathe/> | [Nr10-Mathe](https://github.com/bzjrdt2rzb-maker/Nr10-Mathe) |
 | Nr3 for PowerPoint | App | <https://bzjrdt2rzb-maker.github.io/Nr3-for-PowerPoint/studio.html> | [Nr3-for-PowerPoint](https://github.com/bzjrdt2rzb-maker/Nr3-for-PowerPoint) |
 | Länder-Kilometer | App | <https://bzjrdt2rzb-maker.github.io/RepoNR1/> | [RepoNR1](https://github.com/bzjrdt2rzb-maker/RepoNR1) |
 
